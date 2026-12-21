@@ -1,3 +1,3 @@
-# DIYA_DEMO
+ # DIYA_DEMO
 this i a second repo <br>
-Author -Diya Chauniyal
+Author -Diya Chauniyal( my name )
